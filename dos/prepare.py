@@ -7,7 +7,7 @@ import archive
 
 HERE = Path(__file__).resolve().parent
 SRC, OUT, REF = HERE.parent / 'src', HERE / 'build', HERE / 'ref'
-DEDOS = Path.home().joinpath('agent/dedos')
+DEDOS = Path(os.environ.get('RETRO_WORKSPACE', '.'))
 SDK = Path.home().joinpath('agent/wgmod/wg312-recovery/older-cd/dos/unpacked/GALSRC')     # Worldgroup 3.00 DOS SDK
 SHA = '8c6b1690410927629696192e6652901c75ed409cfa2baf69b7af6ec2c1d205c5'
 OBJECTS = ['BLAKJACK', 'BJAGENT']                                                # link order = code segments 2 and 3
